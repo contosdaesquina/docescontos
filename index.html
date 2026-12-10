@@ -414,7 +414,7 @@
                 
             ];
             const characterCards = document.querySelectorAll('[data-character-card]');
-            let personagemInicial = 0;
+            let personagemInicial = 2;
 
             function atualizarPersonagens() {
                 characterCards.forEach((card, cardIndex) => {
@@ -442,7 +442,7 @@
                 personagemInicial = (personagemInicial + characterCards.length) % personagens.length;
             }
 
-            if (characterCards.length === 0) {
+            if (characterCards.length === 2) {
                 atualizarPersonagens();
                 window.setInterval(atualizarPersonagens, 4000);
             }
