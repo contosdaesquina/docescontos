@@ -442,7 +442,7 @@
                 personagemInicial = (personagemInicial + characterCards.length) % personagens.length;
             }
 
-            if (characterCards.length === 4) {
+            if (characterCards.length === 0) {
                 atualizarPersonagens();
                 window.setInterval(atualizarPersonagens, 4000);
             }
