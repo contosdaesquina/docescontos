@@ -40,7 +40,7 @@
                 <i class="fas fa-moon"></i>
             </button>
             <a href="https://www.instagram.com/doce.conto" target="_blank" rel="noopener noreferrer" class="btn-social" title="Instagram"><i class="fab fa-instagram"></i></a>
-            <a href="https://t.me/lendocontos" target="_blank" rel="noopener noreferrer" class="btn-social" title="Telegram"><i class="fab fa-telegram"></i></a>
+            <a href="https://t.me/lendo" target="_blank" rel="noopener noreferrer" class="btn-social" title="Telegram"><i class="fab fa-telegram"></i></a>
         </div>
     </header>
 
@@ -526,7 +526,7 @@
             async function contarContosPublicados() {
                 try {
                     const { count, error } = await db
-                        .from('contos')
+                        .from('capitulos')
                         .select('*', { count: 'exact', head: true });
 
                     const elemContos = document.getElementById('stat-contos');
